@@ -11,4 +11,4 @@ console.log(result)
 //*Example 2:
 let num = 10;
 let output = num % 2 === 0 ? "Even Number" : "Odd Number"
-console.log(output)
+console.log(output) 
