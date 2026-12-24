@@ -1,4 +1,3 @@
-
 //Destructuring
 // Destructuring was introduced in ES6.
 // It allows us to extract values from arrays and objects
@@ -9,18 +8,18 @@
 
 //*Example 1
 let random = ["Chai", "Biscuit", "MasalaBun", "Boost", "Coffee"];
-// let [r1,r2,r3,r4,r5] = random
-// console.log(r1) //Chai
-// console.log(r2) //Biscuit
-// console.log(r3) //MasalaBun
-// console.log(r4) //Boost
-// console.log(r5) //Coffee
+let [r1, r2, r3, r4, r5] = random
+console.log(r1) //Chai
+console.log(r2) //Biscuit
+console.log(r3) //MasalaBun
+console.log(r4) //Boost
+console.log(r5) //Coffee
 
 //Skipping Values
 
 //*Example 2
 let stuff = ["Laptop", "Books", "Plate", "Soap", "Towel"];
-let [,s1,,s2] = stuff
+let [, s1, , s2] = stuff
 console.log(s1) //Books
 console.log(s2) //Soap
 
@@ -28,12 +27,12 @@ console.log(s2) //Soap
 
 //*Example 3
 let nestedArray = ["Chair", "Door", ["AC", "Mic", ["Pen"]]];
-let [ , , [ , ,[pen]]] = nestedArray
+let [, , [, , [pen]]] = nestedArray
 console.log(pen)
 
 //*Example 4
 let numbers = [1, 2, [3, [4, 5, [6, [8, 9, [10, [11, [12]]]]]]]];
-let [ , , [ , [ , [ , [n1, [ , [n2]]]]]]] = numbers
+let [, , [, [, [, [n1, [, [n2]]]]]]] = numbers
 console.log(n1)
 console.log(n2)
 
@@ -42,9 +41,9 @@ console.log(n2)
 
 //*Example 1
 let food = {
-    name: "Chicken Juicy Mandi",
-    place: "Elite Mandi",
-    price: 320
+  name: "Chicken Juicy Mandi",
+  place: "Elite Mandi",
+  price: 320
 };
 let { name, place, price } = food
 console.log(name) //Chicken Juicy Mandi
@@ -55,10 +54,10 @@ console.log(price) //320
 
 //*Example 2
 let movie = {
-    title: "Peddi",
-    actor: "Ramcharan",
-    actress: "Janhvi Kapoor",
-    rating: 2.5
+  title: "Peddi",
+  actor: "Ramcharan",
+  actress: "Janhvi Kapoor",
+  rating: 2.5
 };
 
 let { actor: hero, actress: heroine } = movie
@@ -69,14 +68,14 @@ console.log(heroine)
 
 //*Example 3
 let drinks = {
-    day: "Sunday",
-    place: {
-        area: "Chaitanyapuri",
-        location: {
-            floor: 4,
-            room: 2
-        }
+  day: "Sunday",
+  place: {
+    area: "Chaitanyapuri",
+    location: {
+      floor: 4,
+      room: 2
     }
+  }
 };
 let { day, place: { location: { room } } } = drinks
 console.log(day) //Sunday
@@ -85,19 +84,19 @@ console.log(room) //2
 //Mixed Destructuring
 // Combination of Array and Object Destructuring.
 let bioData = {
-    name: "Monty",
-    skills: {
-        extracurricular: ["Singing", "Dancing", "Cricket"],
-        technical: [
-            {
-                frontend: ["Html", "Css", "JS", ["ReactJS", ["Redux"]]]
-            }
-        ]
-    }
+  name: "Monty",
+  skills: {
+    extracurricular: ["Singing", "Dancing", "Cricket"],
+    technical: [
+      {
+        frontend: ["Html", "Css", "JS", ["ReactJS", ["Redux"]]]
+      }
+    ]
+  }
 };
-let { skills: { extracurricular: [, d1], technical: [{ frontend: [, , , [, [r1]]] }] } } = bioData
+let { skills: { extracurricular: [, d1], technical: [{ frontend: [, , , [, [e1]]] }] } } = bioData
 console.log(d1)
-console.log(r1)
+console.log(e1)
 
 //Summary
 /*
@@ -115,7 +114,7 @@ Used to extract deeply nested values
 
 */
 
-//!Points
+//Points
 
 //*Destructuring was introduced in ES6.
 //*Array Destructuring works based on index position.
