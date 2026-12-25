@@ -1,15 +1,28 @@
+//!Optional Chaining Operator (?.)
+// Optional Chaining was introduced in ES2020.
+// It is used to safely access properties of an object.
+// If a property does not exist, it returns undefined
+// instead of throwing an error.
+
+//*Syntax
+// object?.property
+
+// If object exists → access property.
+// If object is null or undefined → return undefined.
+
+
 //!Example
 let user = {
-  name: "suresh",
+  name: "Gayatri",
   address: {
-    place: "MTPL",
-    pincode: 505325
+    place: "Chaitanyapuri",
+    pincode: 500035
   }
 }
+
 //*Explanation
 
-//*Without Optional chaning
-console.log(user.address.place.area.landmark)//Uncaught TypeError: Cannot read properties of undefined (reading 'landmark')
-
-//*With OptionalChanning
-console.log(user?.address?.place?.area?.landmark)//Undefine
+// *Without Optional Chaining:
+console.log(user.address.place.area.landmark) //Uncaught TypeError: Cannot read properties of undefined (reading 'landmark')
+//*With Optional Chaining:
+console.log(user?.address?.place?.area?.landmark) //undefined
